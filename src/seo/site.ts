@@ -63,12 +63,12 @@ const INDEXABLE = 'index, follow, max-image-preview:large, max-snippet:-1, max-v
 export const PAGES: Record<string, PageSeo> = {
   home: { path: '/', type: 'WebPage', robots: INDEXABLE, priority: '1.0' },
   about: { path: '/about', image: photo('v1794429501/Marita_Ex_Dir_w2dmin'), imageAlt: 'Marita, Executive Director of Crowned Women and Family Community Services', type: 'AboutPage', robots: INDEXABLE, priority: '0.8' },
-  services: { path: '/services', image: photo('v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_1_qhwznh'), imageAlt: 'Volunteers sorting groceries at the Crowned Women Food Pantry', type: 'CollectionPage', robots: INDEXABLE, priority: '0.9' },
+  services: { path: '/services', image: photo('v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_1_qhwznh'), imageAlt: 'Volunteers sorting groceries at the Crowned Table', type: 'CollectionPage', robots: INDEXABLE, priority: '0.9' },
   cgirls: { path: '/cgirls', type: 'WebPage', robots: INDEXABLE, priority: '0.9' },
   events: { path: '/events', type: 'CollectionPage', robots: INDEXABLE, priority: '0.7' },
   partners: { path: '/partners', type: 'CollectionPage', robots: INDEXABLE, priority: '0.7' },
-  involved: { path: '/get-involved', image: photo('v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_4_ae71yl'), imageAlt: 'A smiling volunteer at the Crowned Women Food Pantry', type: 'WebPage', robots: INDEXABLE, priority: '0.8' },
-  gallery: { path: '/gallery', image: photo('v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_1_qhwznh'), imageAlt: 'Volunteers sorting groceries at the Crowned Women Food Pantry', type: 'CollectionPage', robots: INDEXABLE, priority: '0.7' },
+  involved: { path: '/get-involved', image: photo('v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_4_ae71yl'), imageAlt: 'A smiling volunteer at the Crowned Table', type: 'WebPage', robots: INDEXABLE, priority: '0.8' },
+  gallery: { path: '/gallery', image: photo('v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_1_qhwznh'), imageAlt: 'Volunteers sorting groceries at the Crowned Table', type: 'CollectionPage', robots: INDEXABLE, priority: '0.7' },
   contact: { path: '/contact', type: 'ContactPage', robots: INDEXABLE, priority: '0.8' },
   notFound: { path: '/404', type: 'WebPage', robots: 'noindex, follow', priority: '0' },
 };

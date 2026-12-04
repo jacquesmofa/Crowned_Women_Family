@@ -7,7 +7,7 @@ import InquiryForm, { SERVICE_KEYS } from '@/components/feature/forms/InquiryFor
 import { IMG } from '@/mocks/media';
 
 interface Program { title: string; desc: string; tags: string[]; icon: string }
-const PIMG = [IMG.s1, IMG.s2, IMG.s3, IMG.s4, IMG.s5, IMG.s6];
+const PIMG = [IMG.s1, IMG.s2, IMG.s3, IMG.s4, IMG.s5, IMG.s6, IMG.s7, IMG.s8, IMG.s9];
 
 export default function Services() {
   usePageMeta('services');

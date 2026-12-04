@@ -15,7 +15,7 @@ export default function Cgirls() {
 
   return (
     <>
-      <Panel side="left" img={IMG.cgirlsHero} alt="Black and newcomer professional women standing together on an office terrace at dusk" accent="C">
+      <Panel side="left" img={IMG.cgirlsHero} alt="A diverse group of women professionals meeting around a table" accent="C">
         <p className="stamp" data-reveal>{s('cgirls.eyebrow')}</p>
         <Rich as="h1" html={s('cgirls.title')} data-reveal />
         <div className="flex flex-wrap gap-3" data-reveal>

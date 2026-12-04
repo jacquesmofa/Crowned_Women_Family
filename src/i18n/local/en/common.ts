@@ -1,7 +1,7 @@
 // Central English dictionary for the whole site.
 const en = {
   meta: {
-    gallery: ["Gallery | Crowned Women and Family Community Services", "Photos from the Crowned Women Food Pantry and our community in Mississauga and the Peel Region."],
+    gallery: ["Gallery | Crowned Women and Family Community Services", "Photos from the Crowned Table food pantry and our community in Mississauga and the Peel Region."],
     home: ["Crowned Women and Family Community Services | Peel Region", "Crowned Women and Family Community Services: a women-led, culturally responsive non-profit empowering women, strengthening families and building community across the Peel Region."],
     about: ["About Us | Crowned Women and Family Community Services", "The story, values and leadership of Crowned Women and Family Community Services, a women-led, culturally responsive non-profit serving women and families across the Peel Region."],
     services: ["Programs & Services | Crowned Women and Family Community Services", "Family counseling, youth mentorship, newcomer support, Shine Her Light, board readiness training and CGIRLS: culturally responsive programs across the Peel Region."],
@@ -28,7 +28,7 @@ const en = {
     areas: ["Volunteer", "Mentor", "Board & Civic Readiness", "Event Support", "Partnership / Sponsorship", "Other"],
     support: "How can we support your leadership?", supportHelp: "We value your vision and are here to help you grow as you serve our community.",
     service: "Which service are you interested in?",
-    services: ["Family Counseling", "Youth Mentorship", "Newcomer Support", "Shine Her Light (SHL)", "Board & Civic Readiness Training", "CGIRLS Program", "General Inquiry"],
+    services: ["Crown Care Counselling", "Crown Jewels Youth Mentorship", "Fresh Crown Welcome", "Shine Her Light (SHL)", "Board & Civic Readiness Training", "CGIRLS Program", "Silver Crown Seniors", "Queen's Enterprise Lab", "Royal Heritage Nights", "General Inquiry"],
     message: "Add a message or tell us more about what you need", guests: "Number of guests", choose: "Please choose…",
     submit: "Submit", join: "Join our network", send: "Send Request", rsvp: "Confirm RSVP", sending: "Sending…",
     required: "This field is required.", invalidEmail: "Please enter a valid email address.", tooLong: "Please keep your message under 500 characters.",
@@ -43,7 +43,7 @@ const en = {
       { stamp: "01 · Mississauga, Ontario", lines: ["Empowering [[Women.]]", "Strengthening Families.", "Building Community."], sub: "We uplift the dignity, purpose, and leadership of women and girls, while strengthening families and communities through mentorship, education, and advocacy.", cta: "Donate Now" },
       { stamp: "02 · The invitation", lines: ["Every individual has", "a [[crown]] of worth."], sub: "Our mission is to help them discover and claim it.", cta: "Get Involved" },
       { stamp: "03 · Who we are", lines: ["A women-led", "[[community]] home."], sub: "Founded in Mississauga. Culturally responsive by design.", points: ["3 years of service", "About 1,450 people served annually", "100% dignity focus"] },
-      { stamp: "04 · Our programs", lines: ["Six pillars,", "one [[purpose]]."], points: ["Family Counseling & Youth Mentorship", "Newcomer Support", "Shine Her Light (SHL)", "Board & Civic Readiness · CGIRLS"] },
+      { stamp: "04 · Our programs", lines: ["Nine pillars,", "one [[purpose]]."], points: ["Crown Care Counselling & Crown Jewels Mentorship", "Fresh Crown Welcome · Silver Crown Seniors", "Shine Her Light (SHL)", "Board & Civic Readiness · CGIRLS"] },
       { stamp: "05 · Get involved", lines: ["Help her", "[[shine]] it."], sub: "Every woman carries a light. Volunteer, partner or give, and hold the door open wider.", cta: "Donate Now" },
     ],
     manifesto: "We uplift the dignity, purpose and leadership of women and girls, and strengthen families through *mentorship,* advocacy and culturally responsive *care.*",
@@ -56,16 +56,16 @@ const en = {
     contactStamp: "07 — Get in touch", contactTitle: "Every woman carries a light.||Help her [[shine]] it.",
   },
   pantry: {
-    stamp: "Food Pantry · Powered by your donations",
+    stamp: "Crowned Table · Powered by your donations",
     title: "Every gift becomes||a [[full table]].",
-    lead: "Our Food Pantry is the front door to everything Crowned Women does. A mother who comes in for groceries leaves with food for the week, a warm welcome, and a direct line to counselling, mentorship, newcomer support and our programs for girls. Your donations feed families today and open the door to lasting change.",
+    lead: "Crowned Table, our food pantry, is the front door to everything Crowned Women does. A mother who comes in for groceries leaves with food for the week, a warm welcome, and a direct line to counselling, mentorship, newcomer support and our programs for girls. Your donations feed families today and open the door to lasting change.",
     facts: ["Women-led", "Peel Region", "Volunteer-powered", "Culturally responsive", "Dignity first"],
     alt0: "Crowned Women volunteers packing food boxes at the pantry",
     alt1: "Food sorted and ready to share at the Crowned Women pantry",
     alt2: "A volunteer preparing groceries for families",
     alt3: "Shelves of food donations at the Food Pantry",
     alt4: "Volunteers at work during a Food Pantry day",
-    howTitle: "How the Food Pantry works",
+    howTitle: "How Crowned Table works",
     steps: [
       { title: "Source", text: "We gather food through community donations and careful purchasing, with an eye on fresh and culturally familiar foods." },
       { title: "Sort & pack", text: "Trained volunteers check, sort and pack every box so it is safe, balanced and ready on distribution day." },
@@ -82,7 +82,7 @@ const en = {
     directorStamp: "Leadership",
     directorRole: "Executive Director, Crowned Women and Family Community Services",
     directorAlt: "Marita, Executive Director of Crowned Women and Family Community Services",
-    directorText: "Marita leads the Food Pantry and the team behind it. Hear her explain why this work matters, and who it is for.",
+    directorText: "Marita leads Crowned Table and the team behind it. Hear her explain why this work matters, and who it is for.",
     directorCta: "Watch her welcome",
     receiveTitle: "What donors receive",
     receive: [
@@ -92,15 +92,15 @@ const en = {
       "Recognition across our website and community events"
     ],
     ctaLine: "Your donations keep the shelves [[full]], all year round.",
-    ctaFund: "Donate to the Food Pantry",
+    ctaFund: "Donate to Crowned Table",
     ctaPackage: "Request our donor package",
     packageSubject: "Food Pantry donor package request"
   },
   films: {
-    stamp: "Food Pantry · On film",
+    stamp: "Crowned Table · On film",
     title: "Food, dignity and||[[community]] on every shelf.",
-    sub: "Our Food Pantry keeps families across the Peel Region fed with care and respect. Watch our team and volunteers at work, and hear why this work matters.",
-    nowPlaying: "Now playing", play: "Play video", listLabel: "Food Pantry videos",
+    sub: "Crowned Table keeps families across the Peel Region fed with care and respect. Watch our team and volunteers at work, and hear why this work matters.",
+    nowPlaying: "Now playing", play: "Play video", listLabel: "Crowned Table videos",
   },
   testimonials: [
     { quote: "The leadership training at Crowned Women gave me the tools to start my own business and lead with confidence.", name: "Sarah M.", role: "Founder" },
@@ -108,18 +108,21 @@ const en = {
     { quote: "The mentorship program changed my life. I finally found a path forward and a community that believes in me.", name: "Elena R.", role: "Youth Mentor" },
   ],
   programs: [
-    { title: "Family Counseling", summary: "Culturally responsive counseling for women, youth, couples and families in a safe, respectful space.", desc: "Culturally responsive counseling support for women, youth, couples, and families navigating stress, relationships, emotional well-being, addiction-related concerns, and life transitions. Services are designed to provide a safe, respectful space with referrals to additional community resources when needed. Visitors can submit an intake request to explore available support and eligibility.", tags: ["Women", "Youth", "Couples", "Families"], icon: "ri-heart-2-line" },
-    { title: "Youth Mentorship", summary: "Structured mentorship building confidence, leadership, goal setting and life skills for girls and youth.", desc: "Structured mentorship for girls and youth focused on confidence, leadership, education, goal setting, life skills, and positive community connections. Participants are matched with supportive mentors and encouraged to build practical skills and a strong sense of purpose. Parents, guardians, and youth can submit an interest form to learn about program availability and enrollment.", tags: ["Girls", "Youth", "Parents & guardians"], icon: "ri-seedling-line" },
-    { title: "Newcomer Support", summary: "Settlement guidance, referrals and community connections for newcomers to Mississauga.", desc: "Community support for newcomers adapting to life in Mississauga and the surrounding region. Assistance may include settlement guidance, referrals to local services, community connections, skills development opportunities, and culturally responsive support for women and families. Newcomers can complete an intake form to request information about programs, resources, and available referrals.", tags: ["Newcomers", "Women", "Families"], icon: "ri-map-pin-user-line" },
+    { title: "Crown Care Counselling", summary: "Culturally responsive counseling for women, youth, couples and families in a safe, respectful space.", desc: "Culturally responsive counseling support for women, youth, couples, and families navigating stress, relationships, emotional well-being, addiction-related concerns, and life transitions. Services are designed to provide a safe, respectful space with referrals to additional community resources when needed. Visitors can submit an intake request to explore available support and eligibility.", tags: ["Women", "Youth", "Couples", "Families"], icon: "ri-heart-2-line" },
+    { title: "Crown Jewels Youth Mentorship", summary: "Structured mentorship building confidence, leadership, goal setting and life skills for girls and youth.", desc: "Structured mentorship for girls and youth focused on confidence, leadership, education, goal setting, life skills, and positive community connections. Participants are matched with supportive mentors and encouraged to build practical skills and a strong sense of purpose. Parents, guardians, and youth can submit an interest form to learn about program availability and enrollment.", tags: ["Girls", "Youth", "Parents & guardians"], icon: "ri-seedling-line" },
+    { title: "Fresh Crown Welcome", summary: "Settlement guidance, referrals and community connections for newcomers to Mississauga.", desc: "Community support for newcomers adapting to life in Mississauga and the surrounding region. Assistance may include settlement guidance, referrals to local services, community connections, skills development opportunities, and culturally responsive support for women and families. Newcomers can complete an intake form to request information about programs, resources, and available referrals.", tags: ["Newcomers", "Women", "Families"], icon: "ri-map-pin-user-line" },
     { title: "Shine Her Light (SHL)", summary: "Centring the voices, heritage and excellence of Black women and girls, welcoming all.", desc: "SHL centres the voices, heritage, and excellence of Black women and girls, creating a space where they are seen, celebrated, equipped, and connected, while warmly welcoming all women and girls. Rooted in African and Caribbean culture, faith, and community values, each gathering blends inspiration, practical skills, intergenerational mentorship, and sisterhood. Every woman carries a light; CWFCS exists to help her shine it.", tags: ["Black women & girls", "All women & girls"], icon: "ri-sun-line" },
     { title: "Board & Civic Readiness Training", summary: "Quarterly training preparing women to serve on boards, school councils and committees.", desc: "Offered quarterly, this training prepares women to serve on boards, school councils, and community committees, with partners like Peel District School Board.", tags: ["Women", "Emerging leaders"], icon: "ri-government-line" },
     { title: "CGIRLS", summary: "Crowned Girls Empowerment: helping women enter, advance and lead in top professional sectors.", desc: "Crowned Girls Empowerment is an intensive empowerment and training program that equips women, with a focus on Black women, newcomers, and women facing systemic barriers, to enter, advance, and lead in Canada's top professional sectors.", tags: ["Black women", "Newcomer women", "Women facing systemic barriers"], icon: "ri-vip-crown-2-line" },
+    { title: "Silver Crown Seniors", summary: "Friendship, wellness and gentle activity for older women and seniors in the Peel Region.", desc: "Silver Crown Seniors brings older women and seniors together for friendship, gentle exercise, health information and outings, so no elder in our community is left alone. Seniors are also invited to share their wisdom with our younger participants.", tags: ["Seniors", "Older women", "Caregivers"], icon: "ri-user-heart-line" },
+    { title: "Queen's Enterprise Lab", summary: "Small business, digital and tech skills for women ready to build their own income.", desc: "Queen's Enterprise Lab helps women start and grow small businesses and step into tech: business planning, money management, marketing, digital tools and mentoring from women who have done it.", tags: ["Women", "Entrepreneurs", "Women in tech"], icon: "ri-store-2-line" },
+    { title: "Royal Heritage Nights", summary: "Music, food, fashion and stories celebrating the cultures of the women and families we serve.", desc: "Royal Heritage Nights celebrate the many cultures in our community with music, food, fashion and storytelling. They are open to all neighbours and a joyful way for families to share their heritage with their children.", tags: ["Families", "Community", "All ages"], icon: "ri-music-2-line" },
   ],
   events: {
     stamp: "Events", title: "Gather, learn and [[celebrate]].", sub: "Cultural celebrations, skills workshops and leadership conversations across Mississauga.",
     filters: { all: "All", festival: "Festival", workshop: "Workshop", panel: "Panel" },
     list: [
-      { id: "festival", type: "festival", day: "18", month: "NOV", date: "Wed, Nov 18", title: "Cultural Celebration Festival", venue: "Living Arts Centre, Mississauga", action: "tickets" },
+      { id: "festival", type: "festival", day: "18", month: "NOV", date: "Wed, Nov 18", title: "Royal Heritage Nights", venue: "Living Arts Centre, Mississauga", action: "tickets" },
       { id: "workshop", type: "workshop", day: "18", month: "NOV", date: "Wed, Nov 18", title: "Empowerment and Leadership Skills Workshop", venue: "CWF Community Centre", action: "rsvp" },
       { id: "panel", type: "panel", day: "18", month: "NOV", date: "Wed, Nov 18", title: "Women in Leadership Panel Discussion", venue: "Mississauga Central Library", action: "rsvp" },
     ],
@@ -182,7 +185,7 @@ const en = {
     gridStamp: "02 — Working together", gridTitle: "Partners who [[open]] doors.", yourLogo: "Your logo here", logoNote: "[Logo: to be added]",
     typesStamp: "03 — Ways to partner", typesTitle: "Three ways to [[stand]] with us.",
     types: [
-      { t: "Program Sponsor", d: "Support a specific program such as CGIRLS, Shine Her Light or Youth Mentorship and help it reach more women and families.", icon: "ri-hand-heart-line" },
+      { t: "Program Sponsor", d: "Support a specific program such as CGIRLS, Shine Her Light or Crown Jewels Youth Mentorship and help it reach more women and families.", icon: "ri-hand-heart-line" },
       { t: "Community Partner", d: "Schools, faith groups and community organizations working alongside us to connect people with culturally responsive support.", icon: "ri-community-line" },
       { t: "Corporate / Employer Partner", d: "Employers who open pathways for women to enter, advance and lead, through mentorship, visibility and opportunity.", icon: "ri-building-4-line" },
     ],

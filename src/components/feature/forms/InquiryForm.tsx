@@ -5,7 +5,7 @@ import { Field, Trap, FormFeedback, SuccessCard } from '@/components/feature/for
 
 // Form B — Service Inquiry.
 const FORM_URL = 'https://readdy.ai/api/form/dblc6adb5pdo4itvs6m0';
-export const SERVICE_KEYS = ['counseling', 'mentorship', 'newcomer', 'shl', 'board', 'cgirls', 'general'];
+export const SERVICE_KEYS = ['counseling', 'mentorship', 'newcomer', 'shl', 'board', 'cgirls', 'seniors', 'enterprise', 'heritage', 'general'];
 
 export default function InquiryForm({ idSuffix = 'main' }: { idSuffix?: string }) {
   const { s, o } = useTx();

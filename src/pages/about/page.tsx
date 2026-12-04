@@ -29,7 +29,7 @@ export default function About() {
         <p className="sub" data-reveal>{s('tagline')}</p>
       </Panel>
 
-      <Panel side="right" img={IMG.aboutStory} alt="Three generations of Black women sharing tea by a warm window">
+      <Panel side="right" img={IMG.aboutStory} alt="A father and son grilling together in their backyard">
         <p className="stamp" data-reveal>{s('about.storyStamp')}</p>
         <Rich as="h2" html={s('about.storyTitle')} data-reveal />
         <p className="sub" data-reveal>{s('about.story')}</p>

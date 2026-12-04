@@ -57,7 +57,7 @@ export default function HomePanels() {
         </div>
       </Panel>
 
-      <Panel id="cgirls" side="left" img={IMG.cgirls} alt="Confident Black professional woman by an office window at dusk" accent="C" accentPos="right-[30vw] bottom-[10%]">
+      <Panel id="cgirls" side="left" img={IMG.cgirls} alt="Two women in formal attire working together in an office" accent="C" accentPos="right-[30vw] bottom-[10%]">
         <p className="stamp" data-reveal>{s('home.cgirlsStamp')}</p>
         <Rich as="h2" html={s('home.cgirlsTitle')} data-reveal />
         <p className="sub" data-reveal>{s('home.cgirlsSub')}</p>
@@ -68,7 +68,7 @@ export default function HomePanels() {
 
       <VideoReel />
 
-      <Panel id="gatherings" side="right" img={IMG.events} alt="Women celebrating at an African and Caribbean cultural evening" accent="18" accentPos="left-[8vw] bottom-[12%]">
+      <Panel id="gatherings" side="right" img={IMG.events} alt="Women in African print clothing celebrating together at home" accent="18" accentPos="left-[8vw] bottom-[12%]">
         <p className="stamp" data-reveal>{s('home.eventsStamp')}</p>
         <Rich as="h2" html={s('home.eventsTitle')} data-reveal />
         <div className="grid gap-3 mt-2">

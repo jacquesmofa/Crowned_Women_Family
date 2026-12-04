@@ -14,3 +14,8 @@
 
 ## Forms (action needed)
 - The RSVP, inquiry and volunteer forms still send to Readdy's form service (`readdy.ai/api/form/...`), not to Crowned's inbox. Create a free Web3Forms key with Crowned's email (see the report) so messages arrive.
+
+## Programs and photos (3 Dec 2026)
+- Programs named in Crowned Women's own style (EN + FR): Crown Care Counselling (was Family Counseling), Crown Jewels Youth Mentorship, Fresh Crown Welcome (newcomers), Shine Her Light, Board & Civic Readiness, CGIRLS, plus three new: Silver Crown Seniors, Queen's Enterprise Lab (small business and women in tech), Royal Heritage Nights. The food pantry is now "Crowned Table". Confirm leads and schedules for the new ones before promoting dates.
+- 22 AI placeholder pictures replaced with free Pexels photos in North American settings. ❓ Still AI: the three team portraits on About (team1–3 in `src/mocks/media.ts`): send real photos of the team.
+- ❓ The testimonials in `src/i18n/local/*/common.ts` (e.g. "Elena R., Youth Mentor") look invented: confirm they are real people who agreed, or remove them.
