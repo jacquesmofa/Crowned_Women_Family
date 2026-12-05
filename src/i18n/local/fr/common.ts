@@ -122,11 +122,11 @@ const fr = {
     stamp: "Événements", title: "Se rassembler, apprendre et [[célébrer]].", sub: "Célébrations culturelles, ateliers de compétences et conversations sur le leadership à Mississauga.",
     filters: { all: "Tous", festival: "Festival", workshop: "Atelier", panel: "Table ronde" },
     list: [
-      { id: "festival", type: "festival", day: "18", month: "NOV", date: "mer. 18 nov.", title: "Royal Heritage Nights", venue: "Living Arts Centre, Mississauga", action: "tickets" },
+      { id: "festival", type: "festival", day: "18", month: "NOV", date: "mer. 18 nov.", title: "Royal Heritage Nights", venue: "Living Arts Centre, Mississauga", action: "rsvp" },
       { id: "workshop", type: "workshop", day: "18", month: "NOV", date: "mer. 18 nov.", title: "Atelier d’autonomisation et de leadership", venue: "CWF Community Centre", action: "rsvp" },
       { id: "panel", type: "panel", day: "18", month: "NOV", date: "mer. 18 nov.", title: "Table ronde : les femmes et le leadership", venue: "Bibliothèque centrale de Mississauga", action: "rsvp" },
     ],
-    tickets: "Acheter des billets", rsvp: "Confirmer", soon: "D’autres événements seront annoncés bientôt.", modalTitle: "Confirmer ma présence :", close: "Fermer",
+    tickets: "Acheter des billets", rsvp: "Confirmer", soon: "", modalTitle: "Confirmer ma présence :", close: "Fermer",
   },
   about: {
     stamp: "01 — À propos", title: "Notre héritage de [[leadership]].",
@@ -182,7 +182,7 @@ const fr = {
   partners: {
     stamp: "01 — Nos partenaires", title: "Ensemble, nous accomplissons [[davantage]].",
     sub: "Nos partenaires nous aident à ouvrir des portes aux femmes, aux jeunes et aux familles de Mississauga et de la région de Peel.",
-    gridStamp: "02 — En collaboration", gridTitle: "Des partenaires qui [[ouvrent]] des portes.", yourLogo: "Votre logo ici", logoNote: "[Logo : à ajouter]",
+    gridStamp: "02 — En collaboration", gridTitle: "Des partenaires qui [[ouvrent]] des portes.", yourLogo: "Votre logo ici", logoNote: "",
     typesStamp: "03 — Façons de collaborer", typesTitle: "Trois façons de nous [[soutenir]].",
     types: [
       { t: "Commanditaire de programme", d: "Soutenez un programme précis comme CGIRLS, Shine Her Light ou le mentorat jeunesse pour qu’il rejoigne plus de femmes et de familles.", icon: "ri-hand-heart-line" },
@@ -202,7 +202,7 @@ const fr = {
     formStamp: "02 — Rejoindre notre réseau", formTitle: "Servez là où vous vous sentez [[forte]].",
     donateStamp: "03 — Donner", donateTitle: "Chaque don l’aide à [[briller]].",
     donate: "Votre soutien alimente le mentorat, le soutien aux nouveaux arrivants, le counseling familial et les programmes de leadership à Mississauga.",
-    receipt: "[Renseignements sur les reçus de bienfaisance : à confirmer]",
+    receipt: "",
   },
   contact: {
     stamp: "01 — Contact", title: "Découvrez nos services et [[écrivez-nous]].",
@@ -221,7 +221,7 @@ const fr = {
     mission: "Aider chaque femme et chaque fille à découvrir et à revendiquer sa couronne de valeur.",
     quick: "Liens rapides", programs: "Programmes", contact: "Contact",
     rights: "© 2026 Crowned Women and Family Community Services (CWFCS). Tous droits réservés.",
-    charity: "[Numéro d’organisme de bienfaisance enregistré : à ajouter]", line: "Chaque femme porte une [[lumière]].",
+    charity: "", line: "Chaque femme porte une [[lumière]].",
   },
   gallery: { stamp: "Galerie", title: "Moments de notre [[communauté]].", sub: "De vraies photos de notre banque alimentaire et de nos programmes. Touchez une photo pour l’agrandir.", cta: "Devenir bénévole" },
   notFound: { title: "Cette porte ne mène [[nulle part]].", sub: "La page que vous cherchez est introuvable." },

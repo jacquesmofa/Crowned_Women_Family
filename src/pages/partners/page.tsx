@@ -23,15 +23,11 @@ export default function Partners() {
       <section className="px-4 md:px-6 lg:px-[8vw] py-24 md:py-32" style={{ background: 'var(--surface)' }}>
         <p className="stamp" data-reveal>{s('partners.gridStamp')}</p>
         <Rich as="h2" html={s('partners.gridTitle')} className="text-3xl md:text-5xl font-semibold tracking-tight mt-3 mb-12" data-reveal />
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-5">
+        <div className="grid grid-cols-1 sm:max-w-sm gap-4 md:gap-5">
           <div className="card logo-tile h-36 md:h-44 flex flex-col items-center justify-center gap-2 text-center p-4" data-reveal>
             <i className="ri-school-line text-3xl" style={{ color: 'var(--accent)' }} />
             <span className="font-semibold text-sm md:text-base">Peel District School Board</span>
-            <span className="text-[11px]" style={{ color: 'var(--muted)' }}>{s('partners.logoNote')}</span>
           </div>
-          {[1, 2, 3, 4, 5].map((n) => (
-            <div key={n} className="h-36 md:h-44 rounded-[18px] flex items-center justify-center text-sm" style={{ border: '1px dashed color-mix(in srgb, var(--text) 22%, transparent)', color: 'var(--muted)' }} data-reveal>{s('partners.yourLogo')}</div>
-          ))}
         </div>
       </section>
 

@@ -57,7 +57,6 @@ export default function Events() {
               </article>
             ))}
           </div>
-          <p className="text-sm" style={{ color: 'var(--muted)' }}>{s('events.soon')}</p>
         </div>
       </Panel>
 

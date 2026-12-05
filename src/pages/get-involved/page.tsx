@@ -62,7 +62,6 @@ export default function GetInvolved() {
           {/* TODO: connect to CanadaHelps / Stripe / client's donation processor */}
           <a href="#donate" className="btn btn-gold !min-h-[56px] !px-8 text-base">{s('common.donateNow')} <i className="ri-heart-fill" /></a>
         </div>
-        <p className="text-xs" style={{ color: 'var(--muted)' }} data-reveal>{s('involved.receipt')}</p>
       </Panel>
     </>
   );

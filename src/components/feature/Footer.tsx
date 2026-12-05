@@ -36,7 +36,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-16 pt-6 flex flex-col lg:flex-row gap-4 lg:items-center justify-between text-xs" style={{ borderTop: '1px solid color-mix(in srgb, var(--text) 10%, transparent)', color: 'var(--muted)' }}>
-          <div className="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-6"><span>{s('footer.rights')}</span><span>{s('footer.charity')}</span></div>
+          <div className="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-6"><span>{s('footer.rights')}</span>{s('footer.charity') && <span>{s('footer.charity')}</span>}</div>
           <div className="flex items-center gap-4">
             <LangToggle small />
             {/* Social links: placeholders until the client provides URLs */}
