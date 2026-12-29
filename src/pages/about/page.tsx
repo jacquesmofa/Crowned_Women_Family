@@ -11,7 +11,7 @@ interface Value { t: string; d: string }
 interface Member { name: string; role: string }
 
 const SERVE_ICONS = ['ri-women-line', 'ri-seedling-line', 'ri-home-heart-line', 'ri-earth-line'];
-const TEAM_IMG = [IMG.team1, IMG.team2, IMG.team3];
+const initials = (name: string) => name.split(' ').map((part) => part[0]).join('').slice(0, 2);
 
 export default function About() {
   usePageMeta('about');
@@ -74,10 +74,10 @@ export default function About() {
         <Rich as="h2" html={s('about.teamTitle')} className="text-3xl md:text-5xl font-semibold tracking-tight mt-3 mb-12" data-reveal />
         {/* CONTENT: confirm with client before launch */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" data-parallax="-0.04">
-          {team.map((m, i) => (
+          {team.map((m) => (
             <figure key={m.name} className="m-0 group" data-reveal>
-              <div className="arch w-full h-[380px] md:h-[440px]" style={{ border: '1px solid color-mix(in srgb, var(--accent) 35%, transparent)' }}>
-                <img src={TEAM_IMG[i]} alt={`${m.name}, ${m.role}`} title={m.name} loading="lazy" className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
+              <div className="arch grid w-full h-[380px] md:h-[440px] place-items-center" style={{ border: '1px solid color-mix(in srgb, var(--accent) 35%, transparent)' }}>
+                <span aria-hidden="true" className="text-[6rem] font-semibold leading-none" style={{ color: 'var(--accent)' }}>{initials(m.name)}</span>
               </div>
               <figcaption className="mt-5"><p className="text-xl font-semibold m-0">{m.name}</p><p className="text-sm m-0 mt-1" style={{ color: 'var(--accent2)' }}>{m.role}</p></figcaption>
             </figure>

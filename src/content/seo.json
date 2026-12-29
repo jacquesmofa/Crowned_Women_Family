@@ -5,7 +5,7 @@
     "url": "https://crownedwomenandfamilycommunityservices.org",
     "locale": "en_CA",
     "localeAlternate": "fr_CA",
-    "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_pad,b_rgb:2a1a2c,w_1200,h_630,f_jpg,q_auto/v1793795522/Croned_Logo_zfvshh.jpg",
+    "image": "/media/share/croned-logo-zfvshh-1200x630.jpg",
     "imageAlt": "Crowned Women and Family Community Services logo on a deep plum background"
   },
   "pages": [
@@ -18,14 +18,14 @@
       "path": "/about",
       "title": "About Us | Crowned Women and Family Community Services",
       "description": "The story, values and leadership of Crowned Women and Family Community Services, a women-led, culturally responsive non-profit serving women and families across the Peel Region.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794429501/Marita_Ex_Dir_w2dmin.jpg",
+      "image": "/media/share/marita-ex-dir-w2dmin-1200x630.jpg",
       "imageAlt": "Marita, Executive Director of Crowned Women and Family Community Services"
     },
     {
       "path": "/services",
       "title": "Programs & Services | Crowned Women and Family Community Services",
       "description": "Family counseling, youth mentorship, newcomer support, Shine Her Light, board readiness training and CGIRLS: culturally responsive programs across the Peel Region.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_1_qhwznh.jpg",
+      "image": "/media/share/whatsapp-image-2026-11-08-at-17-49-10-1-qhwznh-1200x630.jpg",
       "imageAlt": "Volunteers sorting groceries at the Crowned Table"
     },
     {
@@ -47,14 +47,14 @@
       "path": "/get-involved",
       "title": "Get Involved: Volunteer, Partner, Donate | Crowned Women and Family Community Services",
       "description": "Join our mission. Volunteer, become a partner or donate to empower women and strengthen families across the Peel Region.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_4_ae71yl.jpg",
+      "image": "/media/share/whatsapp-image-2026-11-08-at-17-49-10-4-ae71yl-1200x630.jpg",
       "imageAlt": "A smiling volunteer at the Crowned Table"
     },
     {
       "path": "/gallery",
       "title": "Gallery | Crowned Women and Family Community Services",
       "description": "Photos from the Crowned Table and our community in Mississauga and the Peel Region.",
-      "image": "https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1794179134/WhatsApp_Image_2026-11-08_at_17.49.10_1_qhwznh.jpg",
+      "image": "/media/share/whatsapp-image-2026-11-08-at-17-49-10-1-qhwznh-1200x630.jpg",
       "imageAlt": "Volunteers sorting groceries at the Crowned Table"
     },
     {
