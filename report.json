@@ -1,0 +1,493 @@
+{
+ "/media/brand/croned-logo-zfvshh-180-pad.png": {
+  "ok": true,
+  "w": 180,
+  "h": 180,
+  "from": 12677,
+  "bytes": 12197
+ },
+ "/media/brand/croned-logo-zfvshh-32-pad.png": {
+  "ok": true,
+  "w": 32,
+  "h": 32,
+  "from": 1076,
+  "bytes": 951
+ },
+ "/media/brand/croned-logo-zfvshh-16-pad.png": {
+  "ok": true,
+  "w": 16,
+  "h": 16,
+  "from": 410,
+  "bytes": 389
+ },
+ "/media/brand/croned-logo-zfvshh-192-pad.png": {
+  "ok": true,
+  "w": 192,
+  "h": 192,
+  "from": 13798,
+  "bytes": 13604
+ },
+ "/media/brand/croned-logo-zfvshh-512-pad.png": {
+  "ok": true,
+  "w": 512,
+  "h": 512,
+  "from": 72442,
+  "bytes": 68062
+ },
+ "/media/share/croned-logo-zfvshh-1200x630.jpg": {
+  "ok": true,
+  "w": 1200,
+  "h": 630,
+  "from": 121631,
+  "bytes": 84920
+ },
+ "/media/video/food-pantry-iokmeq.mp4": {
+  "ok": true,
+  "from": 5868444,
+  "bytes": 4666481
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40-3-ttfzii.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 394850,
+  "bytes": 167188
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-56-41-pyvor9.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 534316,
+  "bytes": 250362
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-56-40-ctcfgk.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 285384,
+  "bytes": 166252
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-56-42-dgbcpc.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 435349,
+  "bytes": 180088
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-30-5-ja8ksz.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 298411,
+  "bytes": 132920
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-09-1-la8upq.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 353016,
+  "bytes": 160814
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-23-05-59-paqis3.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 610547,
+  "bytes": 303944
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-30-qdw1hk.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 225807,
+  "bytes": 143234
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-30-4-oq0m2q.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 305470,
+  "bytes": 143320
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-10-bhoyet.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 363197,
+  "bytes": 167928
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-30-2-bndl2x.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 298225,
+  "bytes": 130756
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-30-3-lc1cbx.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 287802,
+  "bytes": 128252
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-10-5-hbmd5j.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 225281,
+  "bytes": 141316
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-30-1-u01zff.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 228350,
+  "bytes": 145996
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-10-1-qhwznh.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 357460,
+  "bytes": 164264
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-10-2-cl2xrl.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 230141,
+  "bytes": 152712
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-09-vjgxix.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 740,
+  "sw": 800,
+  "from": 327434,
+  "bytes": 154734
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-10-4-ae71yl.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 220000,
+  "bytes": 141614
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-17-49-10-3-yu5zxm.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 222341,
+  "bytes": 143406
+ },
+ "/media/photos/womens-empowerment-and-family-community-88c2.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/flash-image?query=womens%20empowerment%20and%20family%20community%20services%20nonprofit%20in%20Mississauga%2C%20Ontario%2C%20wide%20establishing%20photo%20of%20the%20business%20conveying%20Serving%20approximately%201%2C450%20people%20annually%20for%20over%20three%20years%2C%20professional%20photography%2C%20natural%20light%2C%20high%20detail%2C%20no%20text%2C%20no%20watermark%2C%20no%20logos%2C%20main%20subject%20placed%20in%20the%20right%20half%20of%20the%20frame%2C%20left%20side%20calm%20and%20uncluttered%20with%20soft%20out-of-focus%20background",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/share/marita-ex-dir-w2dmin-1200x630.jpg": {
+  "ok": true,
+  "w": 1200,
+  "h": 630,
+  "from": 39560,
+  "bytes": 39321
+ },
+ "/media/photos/womens-empowerment-and-family-community-8ddd.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/flash-image?query=womens%20empowerment%20and%20family%20community%20services%20nonprofit%20in%20Mississauga%2C%20Ontario%2C%20photo%20illustrating:%20Leadership%20and%20Economic%20Opportunity%2C%20professional%20photography%2C%20natural%20light%2C%20high%20detail%2C%20no%20text%2C%20no%20watermark%2C%20no%20logos",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/photos/womens-empowerment-and-family-community-d72b.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/flash-image?query=womens%20empowerment%20and%20family%20community%20services%20nonprofit%20in%20Mississauga%2C%20Ontario%2C%20photo%20illustrating:%20Culturally%20Responsive%20Care%2C%20professional%20photography%2C%20natural%20light%2C%20high%20detail%2C%20no%20text%2C%20no%20watermark%2C%20no%20logos",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/share/whatsapp-image-2026-11-08-at-17-49-10-1-qhwznh-1200x630.jpg": {
+  "ok": true,
+  "w": 1200,
+  "h": 630,
+  "from": 123721,
+  "bytes": 122346
+ },
+ "/media/photos/womens-empowerment-and-family-community-e365.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/flash-image?query=womens%20empowerment%20and%20family%20community%20services%20nonprofit%20in%20Mississauga%2C%20Ontario%2C%20behind%20the%20scenes%2C%20the%20team%20at%20work%2C%20candid%2C%20professional%20photography%2C%20natural%20light%2C%20high%20detail%2C%20no%20text%2C%20no%20watermark%2C%20no%20logos",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/photos/womens-empowerment-and-family-community-d21b.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/flash-image?query=womens%20empowerment%20and%20family%20community%20services%20nonprofit%20in%20Mississauga%2C%20Ontario%2C%20the%20team%20and%20workspace%2C%20candid%20group%20photo%2C%20professional%20photography%2C%20natural%20light%2C%20high%20detail%2C%20no%20text%2C%20no%20watermark%2C%20no%20logos",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/photos/womens-empowerment-and-family-community-c786.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/flash-image?query=womens%20empowerment%20and%20family%20community%20services%20nonprofit%20in%20Mississauga%2C%20Ontario%2C%20photo%20illustrating:%20Community%20Partnerships%2C%20professional%20photography%2C%20natural%20light%2C%20high%20detail%2C%20no%20text%2C%20no%20watermark%2C%20no%20logos",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/share/whatsapp-image-2026-11-08-at-17-49-10-4-ae71yl-1200x630.jpg": {
+  "ok": true,
+  "w": 1200,
+  "h": 630,
+  "from": 82253,
+  "bytes": 85142
+ },
+ "/media/photos/stock-1181432.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 194554,
+  "bytes": 83598
+ },
+ "/media/photos/marita-ex-dir-w2dmin.webp": {
+  "ok": true,
+  "w": 1396,
+  "h": 1600,
+  "sw": 800,
+  "from": 116395,
+  "bytes": 76500
+ },
+ "/media/photos/stock-33784419.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 340262,
+  "bytes": 184542
+ },
+ "/media/photos/stock-9705705.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 293410,
+  "bytes": 187222
+ },
+ "/media/photos/stock-1181360.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 182284,
+  "bytes": 93414
+ },
+ "/media/photos/stock-6192450.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 780922,
+  "bytes": 310360
+ },
+ "/media/photos/stock-1181608.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 164839,
+  "bytes": 87224
+ },
+ "/media/photos/portrait-of-a-warm-smiling-7385.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/search-image?query=Portrait%20of%20a%20warm%20smiling%20Black%20woman%20program%20director%20in%20cream%20knit%20sweater%2C%20warm%20amber%20studio%20light%2C%20plain%20deep%20brown%20background%2C%20dignified%20editorial%20portrait%20photography%2C%20soft%20shadows%2C%20warm%20golden%20grade&width=900&height=1200&seq=cw-team-02&orientation=portrait",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/photos/portrait-of-a-thoughtful-black-25ef.webp": {
+  "ok": false,
+  "url": "https://readdy.ai/api/search-image?query=Portrait%20of%20a%20thoughtful%20Black%20woman%20community%20advocate%20in%20charcoal%20coat%2C%20warm%20amber%20studio%20light%2C%20plain%20deep%20brown%20background%2C%20dignified%20editorial%20portrait%20photography%2C%20soft%20shadows%2C%20warm%20golden%20grade&width=900&height=1200&seq=cw-team-03&orientation=portrait",
+  "error": "400 application/json; charset=utf-8 "
+ },
+ "/media/photos/stock-14831654.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 265428,
+  "bytes": 129832
+ },
+ "/media/photos/stock-10484680.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 187808,
+  "bytes": 100604
+ },
+ "/media/photos/portrait-of-a-confident-black-d070.webp": {
+  "ok": true,
+  "w": 900,
+  "h": 1200,
+  "sw": 750,
+  "from": 131336,
+  "bytes": 29056
+ },
+ "/media/photos/stock-23496508.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 900,
+  "sw": 800,
+  "from": 164545,
+  "bytes": 86306
+ },
+ "/media/photos/stock-1325746.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 189360,
+  "bytes": 111606
+ },
+ "/media/photos/stock-8770083.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 199728,
+  "bytes": 99312
+ },
+ "/media/photos/stock-14831743.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 239530,
+  "bytes": 108186
+ },
+ "/media/photos/stock-7446597.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 361635,
+  "bytes": 106446
+ },
+ "/media/photos/stock-40592783.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1060,
+  "sw": 800,
+  "from": 200795,
+  "bytes": 98624
+ },
+ "/media/photos/stock-6457590.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 294995,
+  "bytes": 188422
+ },
+ "/media/photos/stock-6192221.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 293328,
+  "bytes": 176564
+ },
+ "/media/photos/stock-17047405.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 1023616,
+  "bytes": 457792
+ },
+ "/media/photos/stock-6192035.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 747843,
+  "bytes": 316624
+ },
+ "/media/photos/stock-1181736.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 198701,
+  "bytes": 99908
+ },
+ "/media/photos/stock-8497650.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 205492,
+  "bytes": 111170
+ },
+ "/media/photos/stock-8154682.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 201858,
+  "bytes": 108570
+ },
+ "/media/photos/stock-9034969.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 195347,
+  "bytes": 87382
+ },
+ "/media/photos/stock-6764782.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 305413,
+  "bytes": 46694
+ },
+ "/media/photos/stock-36752405.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 377777,
+  "bytes": 237536
+ },
+ "/media/photos/croned-logo-zfvshh-160x160.webp": {
+  "ok": true,
+  "w": 160,
+  "h": 160,
+  "sw": 160,
+  "from": 8287,
+  "bytes": 8276
+ },
+ "/media/share/croned-logo-zfvshh-1200x1200.jpg": {
+  "ok": true,
+  "w": 1200,
+  "h": 1200,
+  "from": 172186,
+  "bytes": 120496
+ },
+ "/media/photos/croned-logo-zfvshh.webp": {
+  "ok": true,
+  "w": 1536,
+  "h": 1024,
+  "sw": 800,
+  "from": 166268,
+  "bytes": 167016
+ }
+}
