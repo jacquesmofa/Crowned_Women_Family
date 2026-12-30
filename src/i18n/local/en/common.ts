@@ -102,11 +102,6 @@ const en = {
     sub: "Crowned Table keeps families across the Peel Region fed with care and respect. Watch our team and volunteers at work, and hear why this work matters.",
     nowPlaying: "Now playing", play: "Play video", listLabel: "Crowned Table videos",
   },
-  testimonials: [
-    { quote: "The leadership training at Crowned Women gave me the tools to start my own business and lead with confidence.", name: "Sarah M.", role: "Founder" },
-    { quote: "As a newcomer, I felt so welcomed and supported. This community is truly a second home for many families.", name: "Maya L.", role: "Family Member" },
-    { quote: "The mentorship program changed my life. I finally found a path forward and a community that believes in me.", name: "Elena R.", role: "Youth Mentor" },
-  ],
   programs: [
     { title: "Crown Care Counselling", summary: "Culturally responsive counseling for women, youth, couples and families in a safe, respectful space.", desc: "Culturally responsive counseling support for women, youth, couples, and families navigating stress, relationships, emotional well-being, addiction-related concerns, and life transitions. Services are designed to provide a safe, respectful space with referrals to additional community resources when needed. Visitors can submit an intake request to explore available support and eligibility.", tags: ["Women", "Youth", "Couples", "Families"], icon: "ri-heart-2-line" },
     { title: "Crown Jewels Youth Mentorship", summary: "Structured mentorship building confidence, leadership, goal setting and life skills for girls and youth.", desc: "Structured mentorship for girls and youth focused on confidence, leadership, education, goal setting, life skills, and positive community connections. Participants are matched with supportive mentors and encouraged to build practical skills and a strong sense of purpose. Parents, guardians, and youth can submit an interest form to learn about program availability and enrollment.", tags: ["Girls", "Youth", "Parents & guardians"], icon: "ri-seedling-line" },
@@ -146,12 +141,8 @@ const en = {
       { t: "Community", d: "We strengthen families and communities through culturally responsive supports, advocacy, and mentorship that bridges gaps and fosters collective growth." },
       { t: "Empowerment", d: "By providing access to education and skills development, we empower women to overcome social and economic barriers and achieve lasting independence." },
     ],
-    teamStamp: "05 — Our leadership team", teamTitle: "The women [[behind]] the mission.",
-    team: [
-      { name: "Sarah Jenkins", role: "Founder & Executive Director" },
-      { name: "Elena Rodriguez", role: "Program Director" },
-      { name: "Marcia Chen", role: "Community Advocate" },
-    ],
+    teamStamp: "05 — Leadership",
+    leader: "Marita leads Crowned Table, our food pantry, and the team behind it.",
     serveStamp: "06 — Who we serve", serveTitle: "Open doors for [[every]] generation.",
     serve: ["Women", "Girls & Youth", "Families", "Newcomers"],
   },

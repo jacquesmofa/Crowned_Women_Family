@@ -5,20 +5,18 @@ import Rich from '@/components/base/Rich';
 import CountUp from '@/components/base/CountUp';
 import Panel from '@/components/feature/Panel';
 import { IMG } from '@/mocks/media';
+import pantry from '@/content/pantry.json';
 
 interface Impact { n: number; suffix: string; label: string; text: string }
 interface Value { t: string; d: string }
-interface Member { name: string; role: string }
 
 const SERVE_ICONS = ['ri-women-line', 'ri-seedling-line', 'ri-home-heart-line', 'ri-earth-line'];
-const initials = (name: string) => name.split(' ').map((part) => part[0]).join('').slice(0, 2);
 
 export default function About() {
   usePageMeta('about');
   const { s, o, lang } = useTx();
   const impact = o<Impact[]>('about.impact');
   const values = o<Value[]>('about.values');
-  const team = o<Member[]>('about.team');
   const serve = o<string[]>('about.serve');
 
   return (
@@ -69,19 +67,21 @@ export default function About() {
         </div>
       </Panel>
 
+      {/* Only people the client has confirmed appear here, with their own photo. */}
       <section className="px-4 md:px-6 lg:px-[8vw] py-24 md:py-32" style={{ background: 'var(--surface)' }}>
-        <p className="stamp" data-reveal>{s('about.teamStamp')}</p>
-        <Rich as="h2" html={s('about.teamTitle')} className="text-3xl md:text-5xl font-semibold tracking-tight mt-3 mb-12" data-reveal />
-        {/* CONTENT: confirm with client before launch */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" data-parallax="-0.04">
-          {team.map((m) => (
-            <figure key={m.name} className="m-0 group" data-reveal>
-              <div className="arch grid w-full h-[380px] md:h-[440px] place-items-center" style={{ border: '1px solid color-mix(in srgb, var(--accent) 35%, transparent)' }}>
-                <span aria-hidden="true" className="text-[6rem] font-semibold leading-none" style={{ color: 'var(--accent)' }}>{initials(m.name)}</span>
-              </div>
-              <figcaption className="mt-5"><p className="text-xl font-semibold m-0">{m.name}</p><p className="text-sm m-0 mt-1" style={{ color: 'var(--accent2)' }}>{m.role}</p></figcaption>
-            </figure>
-          ))}
+        <div className="mx-auto grid max-w-[1100px] items-center gap-12 md:grid-cols-[minmax(0,420px)_1fr] md:gap-16">
+          <div className="arch w-full h-[440px] md:h-[540px]" data-reveal>
+            <img src={pantry.director.photo} alt={s('pantry.directorAlt')} className="w-full h-full object-cover object-top" loading="lazy" />
+          </div>
+          <div>
+            <p className="stamp" data-reveal>{s('about.teamStamp')}</p>
+            <h2 className="text-4xl md:text-6xl font-semibold tracking-tight mt-3 mb-2" data-reveal>{pantry.director.name}</h2>
+            <p className="m-0 text-lg" style={{ color: 'var(--accent2)' }} data-reveal>{s('pantry.directorRole')}</p>
+            <p className="sub mt-6" data-reveal>{s('about.leader')}</p>
+            <div className="mt-8" data-reveal>
+              <Link to="/#pantry" className="btn btn-gold">{s('pantry.directorCta')} <i className="ri-arrow-right-line" /></Link>
+            </div>
+          </div>
         </div>
       </section>
 

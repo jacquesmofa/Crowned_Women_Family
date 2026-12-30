@@ -18,5 +18,5 @@
 ## Programs and photos (3 Dec 2026)
 - Programs named in Crowned Women's own style (EN + FR): Crown Care Counselling (was Family Counseling), Crown Jewels Youth Mentorship, Fresh Crown Welcome (newcomers), Shine Her Light, Board & Civic Readiness, CGIRLS, plus three new: Silver Crown Seniors, Queen's Enterprise Lab (small business and women in tech), Royal Heritage Nights. The food pantry is now "Crowned Table". Confirm leads and schedules for the new ones before promoting dates.
 - 22 AI placeholder pictures replaced with free Pexels photos in North American settings. ❓ Still AI: the three team portraits on About (team1–3 in `src/mocks/media.ts`): send real photos of the team.
-- ❓ The testimonials in `src/i18n/local/*/common.ts` (e.g. "Elena R., Youth Mentor") look invented: confirm they are real people who agreed, or remove them.
-- (29 Dec 2026) About page, leadership: the three computer-generated portraits are gone (two no longer opened) and initials are shown. ❓ Confirm the names (Sarah Jenkins, Elena Rodriguez, Marcia Chen; elsewhere the site says Marita is executive director) and send real photos.
+- (30 Dec 2026) Removed for good, on the owner's instruction: the invented leadership team (Sarah Jenkins, Elena Rodriguez, Marcia Chen) and the invented testimonials. The About page shows Marita only, with her real photo. Add other team members with their real name and photo.
+- ❓ Confirm the figure "about 1,450 people served annually" (home and About).
